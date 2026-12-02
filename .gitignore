@@ -1,0 +1,13 @@
+# Large data you can always download again with the scripts - keep it off GitHub
+data/raw/
+data/clean/
+data/figures/
+players_sample.csv
+
+# Python clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
