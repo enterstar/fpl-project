@@ -31,6 +31,6 @@ FPL's API only shows the current ep_next, so it has to be saved before each game
 - `data/snapshots/ep_next_daily.csv`: one row per player per day (ep_next, status, chance of playing, news, price)
 - `data/snapshots/bootstrap/bootstrap_<date>.json.gz`: a compressed copy of the full API reply
 
-To use it for gameweek N, take the last snapshot with `next_gw == N` taken before `next_deadline_utc`.
+To use it, run `load_snapshots.py` (or import it). It fills blank `chance_of_playing_next_round` values with 100 (blank means FPL has never flagged the player) and picks FPL's final ep_next for each gameweek: the last snapshot taken before that gameweek's deadline.
 
 To run it by hand: Actions tab, "Daily ep_next snapshot", "Run workflow". Because the Action commits every day, run `git pull` before working on the code locally.
