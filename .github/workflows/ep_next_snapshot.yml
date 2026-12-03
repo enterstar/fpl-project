@@ -3,7 +3,7 @@ name: Daily ep_next snapshot
 
 on:
   schedule:
-    - cron: "17 5 * * *"     # every day at 05:17 UTC (05:17 UK time in winter)
+    - cron: "17 5,17 * * *"   # twice a day, 05:17 and 17:17 UTC; the second is a backup if GitHub skips the first
   workflow_dispatch:         # adds a "Run workflow" button so you can test it by hand
 
 permissions:
